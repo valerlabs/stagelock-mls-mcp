@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stagelock-mls-mcp"
-version = "0.2.1"
+version = "0.2.2"
 description = "Open Architectural Pixel-Lock Grading Standard (A+ to F), SVG attestation badge minter, and U.S. MLS virtual staging compliance MCP server."
 readme = "README.md"
 license = "MIT"

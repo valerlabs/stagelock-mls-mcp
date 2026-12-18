@@ -1,4 +1,4 @@
-# StageLock MLS Compliance & Architectural Pixel-Lock MCP (`v0.2.1`)
+# StageLock MLS Compliance & Architectural Pixel-Lock MCP (`v0.2.2`)
 
 Open-source, **100% local-execution (`stdio`)** Model Context Protocol (MCP) server for North American real estate photography workflows, MLS compliance agents, and virtual staging pipelines.
 
@@ -36,3 +36,5 @@ stagelock-mls-mcp
 [StageLock by Valer Labs](https://stage.valerlabs.com/) — Overnight architectural-lock virtual staging for real estate photographers (`$39` per 6-room vacant listing or `$175` 5-pack, 12h turnaround, 12-month unbranded AB 723 / PA Act 99 verification link plus 3-year downloadable offline archive).
 - Full Rules Matrix: https://stage.valerlabs.com/tools/us-mls-virtual-staging-rules
 - Public Disclosure Generator: https://stage.valerlabs.com/tools/mls-disclosure-generator
+
+<!-- mcp-name: io.github.valerlabs/stagelock-mls-mcp -->

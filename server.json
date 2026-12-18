@@ -1,18 +1,22 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.valerlabs/stagelock-mls-mcp",
-  "description": "Architectural Pixel-Lock Standard (Grade A+ to F), SVG badge generator & U.S. MLS virtual staging compliance MCP.",
-  "version": "0.2.1",
+  "title": "StageLock MLS Compliance & Pixel-Lock MCP",
+  "description": "Architectural Pixel-Lock grading (A+ to F), SVG badge minter & U.S. MLS virtual staging compliance.",
+  "version": "0.2.2",
   "repository": {
     "url": "https://github.com/valerlabs/stagelock-mls-mcp",
     "source": "github"
   },
   "packages": [
     {
-      "registry_name": "pypi",
-      "name": "stagelock-mls-mcp",
-      "version": "0.2.1",
-      "runtime": "uvx"
+      "registryType": "pypi",
+      "identifier": "stagelock-mls-mcp",
+      "version": "0.2.2",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }

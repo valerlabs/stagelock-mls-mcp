@@ -76,7 +76,7 @@ def _add_unauthorized_ceiling_chandelier(raw: Image.Image) -> Image.Image:
 
 
 def test_version_schema_and_zero_placeholders():
-    assert stagelock_mls_mcp.__version__ == "0.2.1"
+    assert stagelock_mls_mcp.__version__ == "0.2.2"
     assert len(GRADE_TABLE) == 6
     assert len(VERIFIED_ECOSYSTEM_STACK) >= 1
 
