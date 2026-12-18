@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stagelock-mls-mcp"
+version = "0.2.1"
+description = "Open Architectural Pixel-Lock Grading Standard (A+ to F), SVG attestation badge minter, and U.S. MLS virtual staging compliance MCP server."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "Valer Labs", email = "support@valerlabs.com" }
+]
+keywords = ["mcp", "real-estate", "mls", "virtual-staging", "ab723", "act99", "pixel-lock", "benchmark", "standard"]
+dependencies = [
+  "mcp>=1.2.0",
+  "numpy>=1.24.0",
+  "Pillow>=10.0.0"
+]
+
+[project.urls]
+Homepage = "https://stage.valerlabs.com"
+Specification = "https://stage.valerlabs.com/tools/us-mls-virtual-staging-rules"
+Repository = "https://github.com/valerlabs/stagelock-mls-mcp"
+
+[project.scripts]
+stagelock-mls-mcp = "stagelock_mls_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
